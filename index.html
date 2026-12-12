@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fa">
+  <meta name="description" content="Sandip Nikam — Software Developer and AI Enthusiast. Building thoughtful software, AI-powered products and web experiences.">
+  <title>Sandip Nikam — Software Developer & AI Enthusiast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="progress" id="progress"></div>
+  <header class="nav-wrap">
+    <nav class="nav shell">
+      <a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span><span>SANDIP NIKAM</span></a>
+      <div class="themes" role="group" aria-label="Choose theme"><button type="button" data-set="forest" title="Forest theme" aria-label="Forest theme"></button><button type="button" data-set="daylight" title="Daylight theme" aria-label="Daylight theme"></button><button type="button" data-set="golden" title="Golden Hour (cinematic)" aria-label="Golden Hour cinematic theme"></button><button type="button" data-set="monsoon" title="Monsoon (cinematic)" aria-label="Monsoon cinematic theme"></button></div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a>
+        <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-bg" src="assets/travel.jpg" alt="Sandip sitting on a cliff, looking over misty green hills">
+      <canvas class="rain" aria-hidden="true"></canvas>
+      <div class="bar bar-top"></div><div class="bar bar-bottom"></div>
+      <div class="hero-copy shell">
+        <h1>Sandip <br>Nikam</h1>
+        <p class="hero-line">Exploring ideas. Creating with code and AI.</p>
+        <p class="hero-desc">Computer Science student and software developer from Maharashtra.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See my work</a>
+          <a class="btn btn-quiet" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell about" id="about">
+      <div class="section-kicker">01 / A LITTLE ABOUT ME</div>
+      <div class="about-grid">
+        <div><h2 class="section-title">Curiosity is<br>my <span class="accent">compass.</span></h2></div>
+        <div class="about-copy">
+          <p class="lead">I'm a Computer Science student with a passion for building technology that makes a difference.</p>
+          <p>My interests sit at the intersection of software development, artificial intelligence and data. I enjoy taking an idea from a rough concept to a working product—learning, testing and improving along the way.</p>
+          <p>Beyond the screen, I’m drawn to travel, cultural heritage and the stories places hold. Photography and video editing let me capture those moments; movies and games keep my imagination moving.</p>
+          <div class="about-facts"><div><strong>01</strong><span>Build with purpose</span></div><div><strong>02</strong><span>Learn continuously</span></div><div><strong>03</strong><span>Stay creative</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="shell">
+        <div class="section-kicker">02 / SELECTED WORK</div>
+        <div class="section-heading"><h2 class="section-title">Ideas made<br><span class="accent">tangible.</span></h2><p>A selection of projects where I’ve explored practical problem-solving, product thinking and technology.</p></div>
+        <article class="project-feature">
+          <div class="project-top"><span class="project-index">01 — FEATURED PROJECT</span><span class="project-type">FULL-STACK / AI</span></div>
+          <div class="project-info"><div><h3>AI Job Agent</h3><p class="project-sub">A smarter way to navigate the job search.</p></div><a class="round-link" href="https://github.com/coder6502/ai-job-agent" target="_blank" rel="noreferrer" aria-label="Open AI Job Agent repository">↗</a></div>
+          <p class="project-description">An AI-powered job-search platform designed to help users discover relevant opportunities, understand job fit and keep applications organized. Built with a responsive dashboard and an integrated career assistant.</p>
+          <div class="project-tags"><span>JavaScript</span><span>Supabase</span><span>PostgreSQL</span><span>HTML / CSS</span><span>AI Integration</span></div>
+          <div class="project-gallery">
+            <figure class="shot shot-wide"><img src="assets/landing.webp" alt="AI Job Agent landing page"><figcaption>01 / Product landing page</figcaption></figure>
+            <figure class="shot"><img src="assets/dashboard.webp" alt="AI Job Agent dashboard"><figcaption>02 / Dashboard overview</figcaption></figure>
+            <figure class="shot"><img src="assets/matches.webp" alt="AI Job Agent job matches"><figcaption>03 / Match discovery</figcaption></figure>
+            <figure class="shot"><img src="assets/chat.webp" alt="AI Job Agent AI career chat"><figcaption>04 / AI career assistant</figcaption></figure>
+            <figure class="shot"><img src="assets/profile.webp" alt="AI Job Agent profile page"><figcaption>05 / Profile setup</figcaption></figure>
+          </div>
+          <div class="project-footer"><span>VIEW SOURCE CODE</span><a href="https://github.com/coder6502/ai-job-agent" target="_blank" rel="noreferrer">Explore on GitHub <span>↗</span></a></div>
+        </article>
+        <div class="project-list">
+          <article class="project-row"><span class="project-index">02 / 2025—26</span><div><h3>Fire & Gas Management System</h3><p>A C-based monitoring concept with threshold-driven alerts, supported by requirements, workflow and system architecture documentation.</p><div class="project-tags"><span>C</span><span>SDLC</span><span>System Design</span></div></div></article>
+          <article class="project-row"><span class="project-index">03 / 2025</span><div><h3>Personal Portfolio Website</h3><p>A responsive web experience created to present academic projects, technical skills and certifications.</p><div class="project-tags"><span>HTML5</span><span>CSS3</span><span>Responsive Design</span></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell skills" id="skills">
+      <div class="section-kicker">03 / MY TOOLKIT</div>
+      <div class="section-heading"><h2 class="section-title">Tools of the<br><span class="accent">trade.</span></h2><p>Technologies and practices I use to turn problems into working solutions—and the areas I’m continuing to explore.</p></div>
+      <div class="skill-grid">
+        <div class="skill-card"><span class="skill-number">01</span><h3>Languages</h3><div class="skill-items"><span>Python</span><span>JavaScript</span><span>C</span><span>SQL</span></div></div>
+        <div class="skill-card"><span class="skill-number">02</span><h3>Web & Backend</h3><div class="skill-items"><span>HTML5</span><span>CSS3</span><span>REST APIs</span><span>Supabase</span><span>PostgreSQL</span><span>MySQL</span></div></div>
+        <div class="skill-card"><span class="skill-number">03</span><h3>Data & AI</h3><div class="skill-items"><span>Exploratory Data Analysis</span><span>Data Storytelling</span><span>AI Integration</span><span>Excel</span></div></div>
+        <div class="skill-card"><span class="skill-number">04</span><h3>Tools & Practices</h3><div class="skill-items"><span>Git</span><span>VS Code</span><span>Vercel</span><span>OOP</span><span>DBMS</span><span>SDLC</span></div></div>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="shell">
+        <div class="section-kicker">04 / THE JOURNEY SO FAR</div>
+        <div class="section-heading"><h2 class="section-title">Always in<br><span class="accent">progress.</span></h2><p>Every experience adds a new perspective. Here are a few milestones that have shaped my path so far.</p></div>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-date">2024 — PRESENT</span><div><h3>BSc Computer Science</h3><p>KJ Somaiya College · Savitribai Phule Pune University</p><span class="timeline-note">Building a foundation in computing, software and problem-solving.</span></div></div>
+          <div class="timeline-item"><span class="timeline-date">JUN — OCT 2026</span><div><h3>Data Science Intern</h3><p>Internship Studio (iStudio)</p><span class="timeline-note">Industry training and practical exposure to data science and analytics.</span></div></div>
+          <div class="timeline-item"><span class="timeline-date">2026</span><div><h3>AI Job Agent</h3><p>Independent full-stack project</p><span class="timeline-note">Designed and deployed an AI-assisted job discovery and application tracking experience.</span></div></div>
+        </div>
+        <div class="certs"><span class="project-index">LEARNING & CERTIFICATIONS</span><div class="cert-list"><span>GenAI Powered Data Analytics — TCS Forage</span><span>Data Science & Analytics — HP LIFE</span><span>Data Engineering on AWS — AWS</span><span>Claude with Vertex AI — Anthropic</span><span>Industry-Led Skill Development Programme</span></div></div>
+      </div>
+    </section>
+
+    <section class="section shell beyond">
+      <div class="section-kicker">05 / BEYOND THE CODE</div>
+      <div class="beyond-grid"><div><h2 class="section-title">Life is also<br><span class="accent">the inspiration.</span></h2><p class="beyond-copy">I like exploring new places, learning about cultural heritage and noticing the small details that make a moment memorable. A camera, an edit timeline, a good film or a new game—each gives me another way to look at the world.</p></div>
+        <div class="interest-cloud"><span class="interest i1">Photography <b>✳</b></span><span class="interest i2">Travel <b>↗</b></span><span class="interest i3">Cultural heritage <b>⌁</b></span><span class="interest i4">Video editing <b>▣</b></span><span class="interest i5">Movies <b>◉</b></span><span class="interest i6">Gaming <b>⌘</b></span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="shell contact-inner"><div class="section-kicker">06 / HAVE SOMETHING IN MIND?</div><p class="contact-overline">GOOD IDEAS START WITH A CONVERSATION.</p><h2>Let's build<br><span>something</span><br>meaningful<span class="accent">.</span></h2><a class="contact-mail" href="mailto:sandipnikam466502@gmail.com">sandipnikam466502@gmail.com <span>↗</span></a>
+        <div class="contact-bottom"><div><span class="mini-label">CALL / WHATSAPP</span><a href="tel:+919373466502">+91 93734 66502</a></div><div><span class="mini-label">FIND ME ELSEWHERE</span><div class="footer-social"><a href="https://www.linkedin.com/in/sandipnikam" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/coder6502" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://instagram.com/sandipnikam_6502" target="_blank" rel="noreferrer">Instagram ↗</a></div></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer shell"><a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span><span>SANDIP NIKAM</span></a><span>DESIGNED WITH CURIOSITY · © <span id="year"></span></span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
