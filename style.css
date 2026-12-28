@@ -103,3 +103,5 @@ html,body{overflow-x:clip}
 @media(max-width:850px){[data-look="monsoon"] .hero h1{font-size:25vw}}
 @media(prefers-reduced-motion:reduce){[data-look="monsoon"] .rain{display:none}}
 @media(max-width:560px){[data-look="monsoon"] .hero h1{font-size:22vw}[data-look="monsoon"] .hero{padding-top:44px}}
+
+.hero-actions,.footer-social{flex-wrap:wrap}
